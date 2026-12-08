@@ -1,0 +1,10 @@
+
+Palmmind is an AI-powered document question-answering system.
+
+It uses Retrieval-Augmented Generation (RAG) to answer questions using information from uploaded documents.
+
+The system extracts text from PDF and TXT files, divides the text into smaller chunks, and generates vector embeddings using Google's Gemini embedding model.
+
+These embeddings are stored in Qdrant, a vector database. SQLite stores document metadata, while Redis stores conversational history.
+
+When a user asks a question, the system retrieves relevant document chunks and uses a large language model to generate an answer based on the retrieved information.
