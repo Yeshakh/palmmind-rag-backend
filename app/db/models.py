@@ -1,5 +1,5 @@
 
-from datetime import datetime
+from datetime import datetime, timezone
 
 from sqlalchemy import (
     Column,
@@ -20,10 +20,10 @@ class Document(Base):
     chunking_strategy = Column(String, nullable=False)
     total_chunks = Column(Integer, nullable=False)
     created_at = Column(
-        DateTime,
-        default=datetime.utcnow,
-        nullable=False,
-    )
+    DateTime(timezone=True),
+    default=lambda: datetime.now(timezone.utc),
+    nullable=False,
+)
 
 
 class Booking(Base):
