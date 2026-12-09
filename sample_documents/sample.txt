@@ -1,5 +1,5 @@
 
-Palmmind is an AI-powered document question-answering system.
+Palmmind rag backend is an AI-powered document question-answering system.
 
 It uses Retrieval-Augmented Generation (RAG) to answer questions using information from uploaded documents.
 
